@@ -1,0 +1,10 @@
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\bin\Debug\Praktikum3_103082400014.exe.config
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\bin\Debug\Praktikum3_103082400014.exe
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\bin\Debug\Praktikum3_103082400014.pdb
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.csproj.AssemblyReference.cache
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.Form1.resources
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.Properties.Resources.resources
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.exe
+C:\Users\LOQ\source\repos\Praktikum3_103082400014\Praktikum3_103082400014\obj\Debug\Praktikum3_103082400014.pdb
